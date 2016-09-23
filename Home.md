@@ -8,7 +8,7 @@ Hay que realizar ampliaciones a las siguientes clase
 * Fraction
 
 ### Feature#01
-Crear un método para aumentar a una tercera coordenada en la clase Point.
+Crear un método para multiplicar las dos coordenada en la clase Point.
 
 ### Feature#02
 Realizar un método en la clase User para devolver el nombre del usuarios totalmente en mayúsculas.
