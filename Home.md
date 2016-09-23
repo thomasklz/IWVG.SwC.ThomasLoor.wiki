@@ -2,7 +2,7 @@
 
 Hay que realizar ampliaciones a las siguientes clase
 
-Point
-User
-DecimalCollection
-Fraction
+* Point
+* User
+* DecimalCollection
+* Fraction
