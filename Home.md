@@ -23,4 +23,4 @@ Crear un nuevo método en la clase Fraction que permita sumar el numerador y el 
 Crear un nuevo método en la clase Fraction para saber si es Propia. Las fracciones propias son aquellas cuyo numerador es menor que el denominador. Eje. (1/5)= Propia
 
 ### Feature#06
-Crear un nuevo método en la clase Fraction, para sumar, restar, multiplicar o dividir fracciones
+Crear un nuevo método en la clase Fraction, que permita sumar +1 al numerador. Eje. (1/5)= (2/5)
