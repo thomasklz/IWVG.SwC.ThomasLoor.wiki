@@ -8,20 +8,19 @@ Hay que realizar ampliaciones a las siguientes clase
 * Fraction
 
 ### Feature#01
-Añadir los métodos pertinentes, en la clase Point para poder modificar tanto la coordenada x, como la coordenada y, con sus respectivos test.
+Crear un método para aumentar a una tercera coordenada en la clase Point.
 
 ### Feature#02
-Realizar un método en la clase User para devolver el nombre del usuarios totalmente en mayúsculas, con sus respectivo test.
+Realizar un método en la clase User para devolver el nombre del usuarios totalmente en mayúsculas.
 
 ### Feature#03
-Crear un método llamado **multiplicar** en la clase DecimalCollection, para multiplicar todos sus valores por un número, con sus respectivos test.
+Crear un método para calcular la media en la clase DecimalCollection.
 
 ### Feature#04
-Crear un nuevo método en la clase Fraction, llamado **isEquivalente**, que compruebe que la fracción es equivalente a otra dada.
-**Nota:** Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios
+Crear un nuevo método en la clase Fraction para comparar fracciones: mayor, menor.
 
 ### Feature#05
-Crear un nuevo método en la clase Fraction, llamado **mayor**, que compruebe que la fracción es mayor que otra dada.
+Crear un nuevo método en la clase Fraction, para saber si es isPropia, isImpropia. Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto
 
 ### Feature#06
-Crear un nuevo método en la clase Fraction, llamado **suma**, que sume la fracción es mayor que otra dada.
+Crear un nuevo método en la clase Fraction, para sumar, restar, multiplicar o dividir fracciones
