@@ -8,13 +8,13 @@ Hay que realizar ampliaciones a las siguientes clase
 * Fraction
 
 ### Feature#01
-Crear un método para multiplicar las dos coordenada en la clase Point.
+Crear un método que multiplicar las dos coordenada en la clase Point.
 
 ### Feature#02
 Realizar un método en la clase User para devolver el nombre del usuarios totalmente en mayúsculas.
 
 ### Feature#03
-Crear un método para calcular la media en la clase DecimalCollection.
+Crear un método que que devuelva el promedio de la clase DecimalCollection.
 
 ### Feature#04
 Crear un nuevo método en la clase Fraction para comparar fracciones: mayor, menor.
