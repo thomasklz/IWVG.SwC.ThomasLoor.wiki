@@ -8,7 +8,7 @@ Hay que realizar ampliaciones a las siguientes clase
 * Fraction
 
 ### Feature#01
-Crear un método que multiplicar las dos coordenada en la clase Point.
+Crear un método que multiplicar las dos coordenada en la clase Point.  Eje. (2 * 2)= 4
 
 ### Feature#02
 Realizar un método en la clase User para devolver el nombre del usuarios totalmente en mayúsculas. Eje. (Ronaldo)= RONALDO
