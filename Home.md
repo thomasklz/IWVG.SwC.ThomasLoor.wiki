@@ -14,7 +14,7 @@ Crear un método que multiplicar las dos coordenada en la clase Point.  Eje. (2 
 Realizar un método en la clase User para devolver el nombre del usuarios totalmente en mayúsculas. Eje. (Ronaldo)= RONALDO
 
 ### Feature#03
-Crear un método que que devuelva el promedio de la clase DecimalCollection. Eje. ((2+4)/2)= 3
+Crear un método que que devuelva el promedio de la clase DecimalCollection. Eje. ((2.0 + 4.0)/2.0)= 3.0
 
 ### Feature#04
 Crear un nuevo método en la clase Fraction que permita sumar el numerador y el denominador. Eje. (1/5)= 6 
