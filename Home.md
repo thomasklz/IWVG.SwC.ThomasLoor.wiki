@@ -1,6 +1,6 @@
 # Descripción del proyecto<h1>
 
-La seguiente tarea es realizar ampliaciones a las siguientes clases
+Realizar ampliaciones a las siguientes clases: 
 
 * Point
 * User
